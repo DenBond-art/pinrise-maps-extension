@@ -1,0 +1,137 @@
+{
+  "extName": {
+    "message": "Pinrise — Unternehmens-Check für Google Maps"
+  },
+  "extShortName": {
+    "message": "Pinrise Inspector"
+  },
+  "extDescription": {
+    "message": "Zeigt, wie vollständig ein Google-Maps-Profil ist: Bewertung, Rezensionen, Kategorie, Website, Telefon, Öffnungszeiten, Tipps."
+  },
+  "cardAria": {
+    "message": "Pinrise Profil-Check"
+  },
+  "cardTitle": {
+    "message": "Pinrise Profil-Check"
+  },
+  "scoreLabel": {
+    "message": "Profil-Vollständigkeit"
+  },
+  "scoreGood": {
+    "message": "Starkes Profil"
+  },
+  "scoreOk": {
+    "message": "Luft nach oben"
+  },
+  "scoreLow": {
+    "message": "Ausbaufähig"
+  },
+  "rating": {
+    "message": "Bewertung"
+  },
+  "reviews": {
+    "message": "Rezensionen"
+  },
+  "category": {
+    "message": "Hauptkategorie"
+  },
+  "website": {
+    "message": "Website"
+  },
+  "phone": {
+    "message": "Telefon"
+  },
+  "hours": {
+    "message": "Öffnungszeiten"
+  },
+  "photos": {
+    "message": "Fotos"
+  },
+  "claimed": {
+    "message": "Inhaber bestätigt"
+  },
+  "present": {
+    "message": "Ja"
+  },
+  "missing": {
+    "message": "Fehlt"
+  },
+  "notVisible": {
+    "message": "Nicht sichtbar"
+  },
+  "noRating": {
+    "message": "Noch keine Bewertung"
+  },
+  "claimedYes": {
+    "message": "Wirkt beansprucht"
+  },
+  "claimedNo": {
+    "message": "Nicht beansprucht"
+  },
+  "tipsTitle": {
+    "message": "Schnelle Tipps"
+  },
+  "tipClaim": {
+    "message": "Beanspruchen Sie das Profil — herrenlose Einträge kann jeder ändern, und sie ranken selten."
+  },
+  "tipCategory": {
+    "message": "Wählen Sie eine präzise Hauptkategorie — das stärkste Ranking-Signal, das Sie steuern."
+  },
+  "tipWebsite": {
+    "message": "Verlinken Sie eine Website. Schon eine einfache Seite bringt mehr Vertrauen und Klicks."
+  },
+  "tipPhone": {
+    "message": "Hinterlegen Sie eine Telefonnummer, damit Kunden direkt aus Maps anrufen."
+  },
+  "tipHours": {
+    "message": "Tragen Sie Öffnungszeiten ein — sonst fehlen Sie bei „jetzt geöffnet“."
+  },
+  "tipReviewsFew": {
+    "message": "Bitten Sie zufriedene Kunden jede Woche um Rezensionen; Ziel: über 50."
+  },
+  "tipRating": {
+    "message": "Antworten Sie auf jede Rezension und beheben Sie wiederkehrende Kritik, um über 4,3 zu kommen."
+  },
+  "tipPhotos": {
+    "message": "Laden Sie 20+ echte Fotos hoch: Außenansicht, Räume, Team, Arbeitsbeispiele."
+  },
+  "tipAddress": {
+    "message": "Zeigen Sie eine Adresse oder ein Einzugsgebiet, damit Google weiß, wo Sie ranken sollen."
+  },
+  "tipPosts": {
+    "message": "Veröffentlichen Sie jede Woche einen Google-Beitrag: Angebote, News, Vorher/Nachher."
+  },
+  "tipReplies": {
+    "message": "Beantworten Sie jede Rezension innerhalb von 48 Stunden — auch die mit 5 Sternen."
+  },
+  "ctaAudit": {
+    "message": "Kostenloser Komplett-Check bei Pinrise"
+  },
+  "cardNote": {
+    "message": "Nutzt nur, was diese Seite anzeigt. Es wird nichts gesendet."
+  },
+  "popupLead": {
+    "message": "Öffnen Sie ein beliebiges Unternehmen in Google Maps — in der Seitenleiste erscheint eine kleine Pinrise-Karte mit Profil-Score und schnellen Tipps."
+  },
+  "popupStep1": {
+    "message": "Suchen Sie ein Unternehmen in Google Maps."
+  },
+  "popupStep2": {
+    "message": "Öffnen Sie sein Profil in der Seitenleiste."
+  },
+  "popupStep3": {
+    "message": "Sehen Sie sich Score und Tipps in der Pinrise-Karte an."
+  },
+  "popupAuditBtn": {
+    "message": "Kostenloser Google-Maps-Check"
+  },
+  "popupToolsBtn": {
+    "message": "Kostenlose Local-SEO-Tools"
+  },
+  "popupOpenMaps": {
+    "message": "Google Maps öffnen"
+  },
+  "popupPrivacy": {
+    "message": "Es werden keine Daten erhoben. Alles läuft lokal in Ihrem Browser."
+  }
+}
