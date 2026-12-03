@@ -1,0 +1,137 @@
+{
+  "extName": {
+    "message": "Pinrise — Auditor de fichas para Google Maps"
+  },
+  "extShortName": {
+    "message": "Pinrise Inspector"
+  },
+  "extDescription": {
+    "message": "Comprueba lo completa que está una ficha de Google Maps: valoración, reseñas, categoría, web, teléfono, horario y consejos."
+  },
+  "cardAria": {
+    "message": "Revisión de ficha Pinrise"
+  },
+  "cardTitle": {
+    "message": "Revisión de ficha Pinrise"
+  },
+  "scoreLabel": {
+    "message": "ficha completa"
+  },
+  "scoreGood": {
+    "message": "Ficha sólida"
+  },
+  "scoreOk": {
+    "message": "Se puede mejorar"
+  },
+  "scoreLow": {
+    "message": "Necesita trabajo"
+  },
+  "rating": {
+    "message": "Valoración"
+  },
+  "reviews": {
+    "message": "Reseñas"
+  },
+  "category": {
+    "message": "Categoría principal"
+  },
+  "website": {
+    "message": "Sitio web"
+  },
+  "phone": {
+    "message": "Teléfono"
+  },
+  "hours": {
+    "message": "Horario"
+  },
+  "photos": {
+    "message": "Fotos"
+  },
+  "claimed": {
+    "message": "Propietario verificado"
+  },
+  "present": {
+    "message": "Sí"
+  },
+  "missing": {
+    "message": "Falta"
+  },
+  "notVisible": {
+    "message": "No visible"
+  },
+  "noRating": {
+    "message": "Sin valoración"
+  },
+  "claimedYes": {
+    "message": "Parece reclamada"
+  },
+  "claimedNo": {
+    "message": "Sin reclamar"
+  },
+  "tipsTitle": {
+    "message": "Consejos rápidos"
+  },
+  "tipClaim": {
+    "message": "Reclama esta ficha: cualquiera puede editar una ficha sin propietario y casi nunca posiciona."
+  },
+  "tipCategory": {
+    "message": "Elige una categoría principal precisa: es el factor de posicionamiento que más controlas."
+  },
+  "tipWebsite": {
+    "message": "Añade el enlace a tu web. Incluso una página sencilla genera más confianza y clics."
+  },
+  "tipPhone": {
+    "message": "Añade un teléfono para que te llamen directamente desde Maps."
+  },
+  "tipHours": {
+    "message": "Añade el horario: sin él te pierdes las búsquedas de «abierto ahora»."
+  },
+  "tipReviewsFew": {
+    "message": "Pide reseñas a tus clientes satisfechos cada semana; apunta a más de 50."
+  },
+  "tipRating": {
+    "message": "Responde a todas las reseñas y corrige las quejas repetidas para superar el 4,3."
+  },
+  "tipPhotos": {
+    "message": "Sube más de 20 fotos reales: fachada, interior, equipo y trabajos."
+  },
+  "tipAddress": {
+    "message": "Muestra la dirección o la zona de servicio para que Google sepa dónde mostrarte."
+  },
+  "tipPosts": {
+    "message": "Publica una novedad en Google cada semana: ofertas, noticias, antes y después."
+  },
+  "tipReplies": {
+    "message": "Contesta cada reseña en menos de 48 horas, también las de 5 estrellas."
+  },
+  "ctaAudit": {
+    "message": "Auditoría gratis completa en Pinrise"
+  },
+  "cardNote": {
+    "message": "Solo usa lo que ya ves en esta página. No se envía nada."
+  },
+  "popupLead": {
+    "message": "Abre cualquier negocio en Google Maps y verás una pequeña tarjeta de Pinrise en el panel lateral con la puntuación de la ficha y consejos rápidos."
+  },
+  "popupStep1": {
+    "message": "Busca un negocio en Google Maps."
+  },
+  "popupStep2": {
+    "message": "Abre su ficha en el panel lateral."
+  },
+  "popupStep3": {
+    "message": "Mira la puntuación y los consejos en la tarjeta Pinrise."
+  },
+  "popupAuditBtn": {
+    "message": "Auditoría gratis de Google Maps"
+  },
+  "popupToolsBtn": {
+    "message": "Herramientas de SEO local gratis"
+  },
+  "popupOpenMaps": {
+    "message": "Abrir Google Maps"
+  },
+  "popupPrivacy": {
+    "message": "No recogemos ningún dato. Todo funciona en tu navegador."
+  }
+}
