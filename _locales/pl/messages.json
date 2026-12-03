@@ -1,0 +1,137 @@
+{
+  "extName": {
+    "message": "Pinrise — Inspektor firm dla Map Google"
+  },
+  "extShortName": {
+    "message": "Pinrise Inspector"
+  },
+  "extDescription": {
+    "message": "Sprawdź, jak kompletna jest wizytówka w Mapach Google: ocena, opinie, kategoria, strona, telefon, godziny i szybkie porady."
+  },
+  "cardAria": {
+    "message": "Kontrola wizytówki Pinrise"
+  },
+  "cardTitle": {
+    "message": "Kontrola wizytówki Pinrise"
+  },
+  "scoreLabel": {
+    "message": "kompletność wizytówki"
+  },
+  "scoreGood": {
+    "message": "Mocna wizytówka"
+  },
+  "scoreOk": {
+    "message": "Jest co poprawić"
+  },
+  "scoreLow": {
+    "message": "Wymaga pracy"
+  },
+  "rating": {
+    "message": "Ocena"
+  },
+  "reviews": {
+    "message": "Opinie"
+  },
+  "category": {
+    "message": "Główna kategoria"
+  },
+  "website": {
+    "message": "Strona WWW"
+  },
+  "phone": {
+    "message": "Telefon"
+  },
+  "hours": {
+    "message": "Godziny otwarcia"
+  },
+  "photos": {
+    "message": "Zdjęcia"
+  },
+  "claimed": {
+    "message": "Właściciel zweryfikowany"
+  },
+  "present": {
+    "message": "Tak"
+  },
+  "missing": {
+    "message": "Brak"
+  },
+  "notVisible": {
+    "message": "Niewidoczne"
+  },
+  "noRating": {
+    "message": "Brak oceny"
+  },
+  "claimedYes": {
+    "message": "Wygląda na przejętą"
+  },
+  "claimedNo": {
+    "message": "Nieprzejęta"
+  },
+  "tipsTitle": {
+    "message": "Szybkie porady"
+  },
+  "tipClaim": {
+    "message": "Przejmij tę wizytówkę — bez właściciela każdy może ją edytować, a pozycje są słabe."
+  },
+  "tipCategory": {
+    "message": "Ustaw precyzyjną kategorię główną — to najsilniejszy czynnik rankingu, na który masz wpływ."
+  },
+  "tipWebsite": {
+    "message": "Dodaj link do strony. Nawet prosta strona zwiększa zaufanie i liczbę kliknięć."
+  },
+  "tipPhone": {
+    "message": "Dodaj numer telefonu, żeby klienci dzwonili prosto z Map."
+  },
+  "tipHours": {
+    "message": "Uzupełnij godziny otwarcia — bez nich tracisz wyszukiwania „otwarte teraz”."
+  },
+  "tipReviewsFew": {
+    "message": "Co tydzień proś zadowolonych klientów o opinie; celuj w ponad 50."
+  },
+  "tipRating": {
+    "message": "Odpowiadaj na każdą opinię i usuwaj powtarzające się problemy, by przekroczyć 4,3."
+  },
+  "tipPhotos": {
+    "message": "Dodaj 20+ prawdziwych zdjęć: wejście, wnętrze, zespół i realizacje."
+  },
+  "tipAddress": {
+    "message": "Pokaż adres lub obszar działania, żeby Google wiedział, gdzie Cię wyświetlać."
+  },
+  "tipPosts": {
+    "message": "Co tydzień publikuj wpis w Google: oferty, nowości, zdjęcia przed/po."
+  },
+  "tipReplies": {
+    "message": "Odpowiadaj na każdą opinię w ciągu 48 godzin, także na te pięciogwiazdkowe."
+  },
+  "ctaAudit": {
+    "message": "Pełny darmowy audyt w Pinrise"
+  },
+  "cardNote": {
+    "message": "Korzysta tylko z tego, co widać na tej stronie. Nic nie jest wysyłane."
+  },
+  "popupLead": {
+    "message": "Otwórz dowolną firmę w Mapach Google, a w panelu bocznym pojawi się mała karta Pinrise z oceną kompletności wizytówki i szybkimi poradami."
+  },
+  "popupStep1": {
+    "message": "Wyszukaj firmę w Mapach Google."
+  },
+  "popupStep2": {
+    "message": "Otwórz jej wizytówkę w panelu bocznym."
+  },
+  "popupStep3": {
+    "message": "Sprawdź wynik i porady na karcie Pinrise."
+  },
+  "popupAuditBtn": {
+    "message": "Darmowy audyt Map Google"
+  },
+  "popupToolsBtn": {
+    "message": "Darmowe narzędzia local SEO"
+  },
+  "popupOpenMaps": {
+    "message": "Otwórz Mapy Google"
+  },
+  "popupPrivacy": {
+    "message": "Nie zbieramy żadnych danych. Wszystko działa lokalnie w przeglądarce."
+  }
+}
