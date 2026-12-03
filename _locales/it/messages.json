@@ -1,0 +1,137 @@
+{
+  "extName": {
+    "message": "Pinrise — Ispettore attività per Google Maps"
+  },
+  "extShortName": {
+    "message": "Pinrise Inspector"
+  },
+  "extDescription": {
+    "message": "Scopri quanto è completa una scheda Google Maps: valutazione, recensioni, categoria, sito, telefono, orari e consigli rapidi."
+  },
+  "cardAria": {
+    "message": "Controllo scheda Pinrise"
+  },
+  "cardTitle": {
+    "message": "Controllo scheda Pinrise"
+  },
+  "scoreLabel": {
+    "message": "completezza scheda"
+  },
+  "scoreGood": {
+    "message": "Scheda solida"
+  },
+  "scoreOk": {
+    "message": "Margine di crescita"
+  },
+  "scoreLow": {
+    "message": "Da migliorare"
+  },
+  "rating": {
+    "message": "Valutazione"
+  },
+  "reviews": {
+    "message": "Recensioni"
+  },
+  "category": {
+    "message": "Categoria principale"
+  },
+  "website": {
+    "message": "Sito web"
+  },
+  "phone": {
+    "message": "Telefono"
+  },
+  "hours": {
+    "message": "Orari"
+  },
+  "photos": {
+    "message": "Foto"
+  },
+  "claimed": {
+    "message": "Titolare verificato"
+  },
+  "present": {
+    "message": "Sì"
+  },
+  "missing": {
+    "message": "Manca"
+  },
+  "notVisible": {
+    "message": "Non visibile"
+  },
+  "noRating": {
+    "message": "Nessuna valutazione"
+  },
+  "claimedYes": {
+    "message": "Sembra rivendicata"
+  },
+  "claimedNo": {
+    "message": "Non rivendicata"
+  },
+  "tipsTitle": {
+    "message": "Consigli rapidi"
+  },
+  "tipClaim": {
+    "message": "Rivendica questa scheda: quelle senza titolare le può modificare chiunque e si posizionano male."
+  },
+  "tipCategory": {
+    "message": "Scegli una categoria principale precisa: è il fattore di ranking che controlli di più."
+  },
+  "tipWebsite": {
+    "message": "Aggiungi il link al sito. Anche una pagina semplice aumenta fiducia e clic."
+  },
+  "tipPhone": {
+    "message": "Aggiungi un numero di telefono per farti chiamare direttamente da Maps."
+  },
+  "tipHours": {
+    "message": "Inserisci gli orari: senza, perdi le ricerche «aperto ora»."
+  },
+  "tipReviewsFew": {
+    "message": "Chiedi recensioni ai clienti soddisfatti ogni settimana; punta a superarne 50."
+  },
+  "tipRating": {
+    "message": "Rispondi a tutte le recensioni e risolvi le lamentele ricorrenti per superare 4,3."
+  },
+  "tipPhotos": {
+    "message": "Carica più di 20 foto reali: esterno, interni, team e lavori."
+  },
+  "tipAddress": {
+    "message": "Mostra un indirizzo o un’area servita, così Google sa dove posizionarti."
+  },
+  "tipPosts": {
+    "message": "Pubblica un post su Google ogni settimana: offerte, novità, prima/dopo."
+  },
+  "tipReplies": {
+    "message": "Rispondi a ogni recensione entro 48 ore, anche a quelle da 5 stelle."
+  },
+  "ctaAudit": {
+    "message": "Audit completo gratis su Pinrise"
+  },
+  "cardNote": {
+    "message": "Usa solo ciò che mostra questa pagina. Nulla viene inviato."
+  },
+  "popupLead": {
+    "message": "Apri qualsiasi attività su Google Maps e nel pannello laterale comparirà una piccola scheda Pinrise con il punteggio del profilo e consigli rapidi."
+  },
+  "popupStep1": {
+    "message": "Cerca un’attività su Google Maps."
+  },
+  "popupStep2": {
+    "message": "Apri la sua scheda nel pannello laterale."
+  },
+  "popupStep3": {
+    "message": "Guarda punteggio e consigli nella scheda Pinrise."
+  },
+  "popupAuditBtn": {
+    "message": "Audit gratuito di Google Maps"
+  },
+  "popupToolsBtn": {
+    "message": "Strumenti SEO locale gratuiti"
+  },
+  "popupOpenMaps": {
+    "message": "Apri Google Maps"
+  },
+  "popupPrivacy": {
+    "message": "Nessun dato raccolto. Tutto avviene nel tuo browser."
+  }
+}
