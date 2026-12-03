@@ -1,0 +1,137 @@
+{
+  "extName": {
+    "message": "Pinrise — Business Inspector for Google Maps"
+  },
+  "extShortName": {
+    "message": "Pinrise Inspector"
+  },
+  "extDescription": {
+    "message": "See how complete any Google Maps business profile is: rating, reviews, category, website, phone, hours — plus quick tips."
+  },
+  "cardAria": {
+    "message": "Pinrise profile check"
+  },
+  "cardTitle": {
+    "message": "Pinrise profile check"
+  },
+  "scoreLabel": {
+    "message": "profile completeness"
+  },
+  "scoreGood": {
+    "message": "Strong profile"
+  },
+  "scoreOk": {
+    "message": "Room to grow"
+  },
+  "scoreLow": {
+    "message": "Needs work"
+  },
+  "rating": {
+    "message": "Rating"
+  },
+  "reviews": {
+    "message": "Reviews"
+  },
+  "category": {
+    "message": "Main category"
+  },
+  "website": {
+    "message": "Website"
+  },
+  "phone": {
+    "message": "Phone"
+  },
+  "hours": {
+    "message": "Opening hours"
+  },
+  "photos": {
+    "message": "Photos"
+  },
+  "claimed": {
+    "message": "Owner verified"
+  },
+  "present": {
+    "message": "Yes"
+  },
+  "missing": {
+    "message": "Missing"
+  },
+  "notVisible": {
+    "message": "Not shown"
+  },
+  "noRating": {
+    "message": "No rating yet"
+  },
+  "claimedYes": {
+    "message": "Looks claimed"
+  },
+  "claimedNo": {
+    "message": "Not claimed"
+  },
+  "tipsTitle": {
+    "message": "Quick tips"
+  },
+  "tipClaim": {
+    "message": "Claim this profile — unclaimed listings can be edited by anyone and rarely rank."
+  },
+  "tipCategory": {
+    "message": "Set a precise main category — it is the strongest ranking signal you control."
+  },
+  "tipWebsite": {
+    "message": "Add a website link. Even a one-page site boosts trust and clicks."
+  },
+  "tipPhone": {
+    "message": "Add a phone number so people can call straight from Maps."
+  },
+  "tipHours": {
+    "message": "Add opening hours — profiles without them lose “open now” searches."
+  },
+  "tipReviewsFew": {
+    "message": "Ask happy customers for reviews every week; aim for 50+ to compete locally."
+  },
+  "tipRating": {
+    "message": "Reply to every review and fix recurring complaints to lift the rating above 4.3."
+  },
+  "tipPhotos": {
+    "message": "Upload 20+ real photos: storefront, interior, team and work examples."
+  },
+  "tipAddress": {
+    "message": "Show an address or a service area so Google knows where to rank you."
+  },
+  "tipPosts": {
+    "message": "Publish a Google post every week — offers, news, before/after photos."
+  },
+  "tipReplies": {
+    "message": "Answer every review within 48 hours, including the 5-star ones."
+  },
+  "ctaAudit": {
+    "message": "Full free audit on Pinrise"
+  },
+  "cardNote": {
+    "message": "Based only on what this page shows. Nothing is sent anywhere."
+  },
+  "popupLead": {
+    "message": "Open any business on Google Maps and a small Pinrise card appears in the side panel with a profile completeness score and quick tips."
+  },
+  "popupStep1": {
+    "message": "Search for a business on Google Maps."
+  },
+  "popupStep2": {
+    "message": "Open its profile in the side panel."
+  },
+  "popupStep3": {
+    "message": "Check the score and tips in the Pinrise card."
+  },
+  "popupAuditBtn": {
+    "message": "Free Google Maps audit"
+  },
+  "popupToolsBtn": {
+    "message": "Free local SEO tools"
+  },
+  "popupOpenMaps": {
+    "message": "Open Google Maps"
+  },
+  "popupPrivacy": {
+    "message": "No data is collected. Everything runs locally in your browser."
+  }
+}
