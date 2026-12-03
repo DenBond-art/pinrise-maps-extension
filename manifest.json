@@ -1,0 +1,58 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_extName__",
+  "short_name": "__MSG_extShortName__",
+  "description": "__MSG_extDescription__",
+  "version": "1.0.0",
+  "default_locale": "en",
+  "homepage_url": "https://pinrise.me/?utm_source=chrome-extension&utm_medium=extension&utm_campaign=maps-inspector",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "__MSG_extShortName__",
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.google.com/maps*",
+        "https://maps.google.com/*",
+        "https://www.google.es/maps*",
+        "https://www.google.de/maps*",
+        "https://www.google.it/maps*",
+        "https://www.google.pl/maps*",
+        "https://www.google.com.ua/maps*",
+        "https://www.google.ru/maps*",
+        "https://www.google.co.uk/maps*",
+        "https://www.google.ie/maps*",
+        "https://www.google.fr/maps*",
+        "https://www.google.pt/maps*",
+        "https://www.google.nl/maps*",
+        "https://www.google.be/maps*",
+        "https://www.google.at/maps*",
+        "https://www.google.ch/maps*",
+        "https://www.google.ca/maps*",
+        "https://www.google.com.au/maps*",
+        "https://www.google.com.mx/maps*",
+        "https://www.google.com.ar/maps*",
+        "https://www.google.cl/maps*",
+        "https://www.google.com.co/maps*",
+        "https://www.google.com.pe/maps*",
+        "https://www.google.by/maps*",
+        "https://www.google.kz/maps*"
+      ],
+      "js": ["content/content.js"],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ]
+}
